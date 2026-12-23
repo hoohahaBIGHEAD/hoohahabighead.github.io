@@ -8,7 +8,7 @@
   <title>등록 사진이 적을 때의 비문 식별 실험 &mdash; 포트폴리오 0.1.0 문서</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
-      <link rel="stylesheet" type="text/css" href="../../_static/portfolio.css?v=ea855b00" />
+      <link rel="stylesheet" type="text/css" href="../../_static/portfolio.css?v=e1b219a8" />
 
 
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -185,7 +185,8 @@
 </section>
 <section id="id4">
 <h2>최고점과 마지막 구간의 평균<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
-<p>가상 개체를 만들고 ArcFace와 Triplet을 결합했을 때 한 시점의 최고 식별률은 <strong>92.57%</strong>였습니다. 학습 후반에도 이 조합이 우세한지 확인하기 위해 마지막 10개 에포크의 식별률을 평균했습니다.</p>
+<p>개체당 사진 5장을 등록한 실험에서 기존 논문의 학습 설정을 따른 대조군은 200에포크에 76.04%를 기록했습니다. 반전 이미지를 가상 개체로 구분하고 ArcFace와 Triplet을 결합한 모델의 최고 식별률은 134에포크에 <strong>92.57%</strong>였습니다. 학사논문 표 5와 표 6의 두 실험값 차이는 <strong>16.53%p</strong>입니다.</p>
+<p>최고점을 기록한 모델이 학습 후반에도 우세한지 확인하려고 마지막 10개 에포크의 식별률을 평균했습니다.</p>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>손실 함수</p></th>

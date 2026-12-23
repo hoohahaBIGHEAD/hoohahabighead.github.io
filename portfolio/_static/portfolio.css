@@ -20,7 +20,9 @@
     border-radius: 5px;
 }
 
-.rst-content .profile-text {
+.rst-content #about-me,
+.rst-content #reports,
+.rst-content #reports li p {
     word-break: keep-all;
     overflow-wrap: anywhere;
 }
