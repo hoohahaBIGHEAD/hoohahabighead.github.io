@@ -5,3 +5,37 @@
         margin-bottom: 1rem;
     }
 }
+
+.rst-content .profile-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 4fr);
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.rst-content .profile-intro .profile-portrait {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.rst-content .profile-text {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+}
+
+.rst-content .profile-text p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 620px), (min-width: 769px) and (max-width: 919px) {
+    .rst-content .profile-intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .rst-content .profile-intro .profile-portrait {
+        width: min(42%, 152px);
+        justify-self: center;
+    }
+}
