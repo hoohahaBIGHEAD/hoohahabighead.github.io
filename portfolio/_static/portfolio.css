@@ -1,0 +1,7 @@
+/* Keep labels on the two patent drawings legible on narrow screens. */
+@media (max-width: 540px) {
+    .rst-content #angle-drawings img {
+        width: 100% !important;
+        margin-bottom: 1rem;
+    }
+}

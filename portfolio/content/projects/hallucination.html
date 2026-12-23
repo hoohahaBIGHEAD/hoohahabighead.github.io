@@ -8,6 +8,7 @@
   <title>Fidelity · 분야별 언어 모델 평가 &mdash; 포트폴리오 0.1.0 문서</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/portfolio.css?v=ea855b00" />
 
 
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -47,7 +48,8 @@
 <li class="toctree-l1"><a class="reference internal" href="petnow.html">Petnow Inc.</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="petnow-churn.html">비문 촬영 품질과 재촬영 안내 개선</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id2">한 장의 사진에서 읽을 수 있는 신호</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id3">데이터 준비부터 앱 적용까지</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#angle-drawings">촬영 각도와 펫나우 등록특허</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id4">데이터 준비부터 앱 적용까지</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="petnow-robustness.html">등록 사진이 적을 때의 비문 식별 실험</a><ul>
@@ -59,7 +61,8 @@
 <li class="toctree-l2"><a class="reference internal" href="petnow-search.html">비문 검색에서 후보를 좁히는 방법</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id2">전체를 빠르게 훑고 후보를 다시 비교하기</a></li>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id3">더 빠른 방식을 도입하지 않은 이유</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">팀에서 계속 사용한 도구</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">연구팀이 실험을 비교하는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id5">자동 재학습 검증과 도입 판단</a></li>
 </ul>
 </li>
 </ul>
@@ -67,7 +70,8 @@
 <li class="toctree-l1 current"><a class="reference internal" href="cau-iipl.html">IIPL&#64;CAU</a><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="reflens.html">RefLens · 논문 인용과 원문 대조</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#id1">논문 한 편을 올리면 검토할 곳이 보이도록</a></li>
-<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">사용자가 평가한 부분</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">같은 논문이 여러 번 인용될 때</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id3">사용자가 평가한 부분</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#aaai-2026">AAAI 2026 게재 논문</a></li>
 </ul>
 </li>
@@ -86,7 +90,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../publications.html">논문 및 연구 실적</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id2">주요 논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#academic-papers">주요 논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#reflens">01 · RefLens · 논문 인용 검증</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#fidelity">02 · Fidelity · 분야별 언어 모델 평가</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#conan">03 · CONAN · 설명 가능한 이상 탐지</a></li>
@@ -94,24 +98,29 @@
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#beyond-the-lines">05 · Beyond the Lines · 스케치 자동 채색</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id4">국내 학술대회 논문</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id5">2025 · 영상 구간 검색</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#conference-presentations">국내 학술대회 논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#training-free-iou-clustering-reranking-for-video-moment-retrieval">2025 · 영상 구간 검색</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#dualcolor">2024 · DualColor</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id6">학위논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#theses">학위논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#id7">석사</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id8">학사</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#dog-nose-network-dataset-loss-function-optimizer">학사</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id9">소프트웨어 저작권 등록</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id10">기술 기획 연구</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#software-copyrights">소프트웨어 저작권 등록</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#reports">기술 기획 연구와 보고서</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id11">관련 문서</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#patents">펫나우 촬영 각도 관련 특허</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="smilegate.html">Smilegate AI Membership</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="smg-webtoon.html">ODI · 대사와 그림으로 웹툰 장면 찾기</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
-<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">시연할 기능을 정한 기준</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">독자가 회차를 다시 찾는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id3">시연할 기능을 정한 기준</a></li>
 </ul>
 </li>
 </ul>
@@ -167,11 +176,31 @@
 </tr>
 </tbody>
 </table>
+<p>논문에서는 두 질문 유형을 각각 <em>Aprioristic QA</em>와 <em>Inferential QA</em>로 구분했습니다. 첫 유형은 모델이 스스로 답을 떠올리는 능력을, 둘째는 주어진 근거를 활용해 추론하는 능력을 살핍니다.</p>
 <p>비교한 모델의 규모는 1B에서 14B까지입니다. 70B 모델은 평가용 데이터를 생성하는 데만 사용했습니다.</p>
 </section>
 <section id="id2">
 <h2>어떤 모델을 선택할 것인가<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
-<p>일부 분야에서는 더 작은 모델이 큰 모델보다 좋은 결과를 냈습니다. 원문을 항상 제공할 수 있는 인용 검증 작업이라면 해당 분야의 문맥 기반 결과부터 비교하는 편이 적절합니다.</p>
+<p>생화학 분야의 Qwen3 두 모델을 비교한 결과입니다. 논문 표 1에서 여러 디코딩 온도에 걸쳐 측정한 평균 점수를 가져왔습니다.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>모델</p></th>
+<th class="head text-right"><p>사전 지식 기반</p></th>
+<th class="head text-right"><p>문맥 기반</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Qwen3-1.7B</p></td>
+<td class="text-right"><p>27.40</p></td>
+<td class="text-right"><p><strong>42.80</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>Qwen3-14B</p></td>
+<td class="text-right"><p><strong>30.56</strong></p></td>
+<td class="text-right"><p>39.87</p></td>
+</tr>
+</tbody>
+</table>
+<p>사전 지식으로 답하는 과제에서는 14B가, 원문을 제공하는 과제에서는 1.7B가 더 높은 점수를 받았습니다. 원문을 항상 제공할 수 있는 인용 검증 작업이라면 해당 분야의 문맥 기반 결과부터 비교하는 편이 적절합니다.</p>
 <p>다만 문맥을 제공해도 오답이 나온 이유를 이 비교만으로 확정하기는 어렵습니다. 실제 인용 검증에 적용하려면 원문 수집 실패, 근거 구절 선택 오류, 호출 비용까지 다시 측정해야 합니다.</p>
 <p><a class="reference external" href="https://doi.org/10.1007/978-981-92-2014-4_5">PAKDD 2026 Workshops · RAFDA 논문</a></p>
 </section>

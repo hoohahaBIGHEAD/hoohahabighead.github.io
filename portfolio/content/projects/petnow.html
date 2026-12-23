@@ -8,6 +8,7 @@
   <title>Petnow Inc. &mdash; 포트폴리오 0.1.0 문서</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/portfolio.css?v=ea855b00" />
 
 
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -47,7 +48,8 @@
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Petnow Inc.</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="petnow-churn.html">비문 촬영 품질과 재촬영 안내 개선</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id2">한 장의 사진에서 읽을 수 있는 신호</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id3">데이터 준비부터 앱 적용까지</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#angle-drawings">촬영 각도와 펫나우 등록특허</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id4">데이터 준비부터 앱 적용까지</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="petnow-robustness.html">등록 사진이 적을 때의 비문 식별 실험</a><ul>
@@ -59,7 +61,8 @@
 <li class="toctree-l2"><a class="reference internal" href="petnow-search.html">비문 검색에서 후보를 좁히는 방법</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id2">전체를 빠르게 훑고 후보를 다시 비교하기</a></li>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id3">더 빠른 방식을 도입하지 않은 이유</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">팀에서 계속 사용한 도구</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">연구팀이 실험을 비교하는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id5">자동 재학습 검증과 도입 판단</a></li>
 </ul>
 </li>
 </ul>
@@ -67,7 +70,8 @@
 <li class="toctree-l1"><a class="reference internal" href="cau-iipl.html">IIPL&#64;CAU</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="reflens.html">RefLens · 논문 인용과 원문 대조</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#id1">논문 한 편을 올리면 검토할 곳이 보이도록</a></li>
-<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">사용자가 평가한 부분</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">같은 논문이 여러 번 인용될 때</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id3">사용자가 평가한 부분</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#aaai-2026">AAAI 2026 게재 논문</a></li>
 </ul>
 </li>
@@ -86,7 +90,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../publications.html">논문 및 연구 실적</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id2">주요 논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#academic-papers">주요 논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#reflens">01 · RefLens · 논문 인용 검증</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#fidelity">02 · Fidelity · 분야별 언어 모델 평가</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#conan">03 · CONAN · 설명 가능한 이상 탐지</a></li>
@@ -94,24 +98,29 @@
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#beyond-the-lines">05 · Beyond the Lines · 스케치 자동 채색</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id4">국내 학술대회 논문</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id5">2025 · 영상 구간 검색</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#conference-presentations">국내 학술대회 논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#training-free-iou-clustering-reranking-for-video-moment-retrieval">2025 · 영상 구간 검색</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#dualcolor">2024 · DualColor</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id6">학위논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#theses">학위논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#id7">석사</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id8">학사</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#dog-nose-network-dataset-loss-function-optimizer">학사</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id9">소프트웨어 저작권 등록</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id10">기술 기획 연구</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#software-copyrights">소프트웨어 저작권 등록</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#reports">기술 기획 연구와 보고서</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id11">관련 문서</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#patents">펫나우 촬영 각도 관련 특허</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="smilegate.html">Smilegate AI Membership</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="smg-webtoon.html">ODI · 대사와 그림으로 웹툰 장면 찾기</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
-<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">시연할 기능을 정한 기준</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">독자가 회차를 다시 찾는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id3">시연할 기능을 정한 기준</a></li>
 </ul>
 </li>
 </ul>
@@ -147,7 +156,7 @@
 <p>반려견의 코에 있는 주름 무늬를 비문이라고 합니다. 보호자가 휴대전화로 비문을 찍어 등록하면, 나중에 다른 사람이 찍은 사진으로도 같은 개를 찾을 수 있어야 합니다.</p>
 <p>이 과정에서 생기는 실패를 세 단계로 나눠 다뤘습니다.</p>
 <ul class="simple">
-<li><p><strong>촬영</strong> — 사진을 여러 번 찍어도 등록이 안 될 때, 보호자가 무엇을 바꾸면 되는지 화면에서 안내했습니다.</p></li>
+<li><p><strong>촬영</strong> — 사진을 여러 번 찍어도 등록이 안 될 때, 보호자가 무엇을 바꾸면 되는지 화면에서 안내했습니다. <a class="reference internal" href="../publications.html#patents"><span class="std std-ref">촬영 각도 판단과 펫나우 등록특허</span></a></p></li>
 <li><p><strong>식별</strong> — 등록 사진이 적고 촬영 조건이 달라져도 같은 개가 검색 결과의 첫 번째에 오는지 실험했습니다.</p></li>
 <li><p><strong>검색</strong> — 등록 사진이 늘어날 때 비교 횟수를 줄이는 방법을 연구하고, 기존 검수 방식과 운영 비용을 비교했습니다.</p></li>
 </ul>

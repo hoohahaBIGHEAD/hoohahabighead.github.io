@@ -8,6 +8,7 @@
   <title>ODI · 대사와 그림으로 웹툰 장면 찾기 &mdash; 포트폴리오 0.1.0 문서</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../_static/portfolio.css?v=ea855b00" />
 
 
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
@@ -46,7 +47,8 @@
 <li class="toctree-l1"><a class="reference internal" href="petnow.html">Petnow Inc.</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="petnow-churn.html">비문 촬영 품질과 재촬영 안내 개선</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id2">한 장의 사진에서 읽을 수 있는 신호</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id3">데이터 준비부터 앱 적용까지</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#angle-drawings">촬영 각도와 펫나우 등록특허</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id4">데이터 준비부터 앱 적용까지</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="petnow-robustness.html">등록 사진이 적을 때의 비문 식별 실험</a><ul>
@@ -58,7 +60,8 @@
 <li class="toctree-l2"><a class="reference internal" href="petnow-search.html">비문 검색에서 후보를 좁히는 방법</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id2">전체를 빠르게 훑고 후보를 다시 비교하기</a></li>
 <li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id3">더 빠른 방식을 도입하지 않은 이유</a></li>
-<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">팀에서 계속 사용한 도구</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">연구팀이 실험을 비교하는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id5">자동 재학습 검증과 도입 판단</a></li>
 </ul>
 </li>
 </ul>
@@ -66,7 +69,8 @@
 <li class="toctree-l1"><a class="reference internal" href="cau-iipl.html">IIPL&#64;CAU</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="reflens.html">RefLens · 논문 인용과 원문 대조</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#id1">논문 한 편을 올리면 검토할 곳이 보이도록</a></li>
-<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">사용자가 평가한 부분</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">같은 논문이 여러 번 인용될 때</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id3">사용자가 평가한 부분</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reflens.html#aaai-2026">AAAI 2026 게재 논문</a></li>
 </ul>
 </li>
@@ -85,7 +89,7 @@
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="../publications.html">논문 및 연구 실적</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id2">주요 논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#academic-papers">주요 논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#reflens">01 · RefLens · 논문 인용 검증</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#fidelity">02 · Fidelity · 분야별 언어 모델 평가</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#conan">03 · CONAN · 설명 가능한 이상 탐지</a></li>
@@ -93,24 +97,29 @@
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#beyond-the-lines">05 · Beyond the Lines · 스케치 자동 채색</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id4">국내 학술대회 논문</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id5">2025 · 영상 구간 검색</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#conference-presentations">국내 학술대회 논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#training-free-iou-clustering-reranking-for-video-moment-retrieval">2025 · 영상 구간 검색</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#dualcolor">2024 · DualColor</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id6">학위논문</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#theses">학위논문</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../publications.html#id7">석사</a></li>
-<li class="toctree-l3"><a class="reference internal" href="../publications.html#id8">학사</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#dog-nose-network-dataset-loss-function-optimizer">학사</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id9">소프트웨어 저작권 등록</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../publications.html#id10">기술 기획 연구</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#software-copyrights">소프트웨어 저작권 등록</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#reports">기술 기획 연구와 보고서</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id11">관련 문서</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#patents">펫나우 촬영 각도 관련 특허</a></li>
 </ul>
 </li>
 <li class="toctree-l1 current"><a class="reference internal" href="smilegate.html">Smilegate AI Membership</a><ul class="current">
 <li class="toctree-l2 current"><a class="current reference internal" href="#">ODI · 대사와 그림으로 웹툰 장면 찾기</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#id1">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#id2">시연할 기능을 정한 기준</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id1">독자가 회차를 다시 찾는 방법</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">시연할 기능을 정한 기준</a></li>
 </ul>
 </li>
 </ul>
@@ -146,8 +155,15 @@
 <p><strong>스마일게이트 AI 멤버십  ·  2023.07–2023.11  ·  사용자 조사 설계 및 개발 리드</strong></p>
 <p>어느 회차에서 본 장면인지 기억나지 않아 웹툰을 처음부터 다시 넘겼던 경험이 출발점이었습니다. 독자들에게 장면을 어떻게 다시 찾는지 물었습니다. 그 결과를 바탕으로 대사, 등장인물, 이미지 중 하나만 있어도 회차를 찾을 수 있는 검색 화면을 설계했습니다.</p>
 <section id="id1">
-<h2>긴 웹툰 한 회를 검색 가능한 단위로 만들기<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
-<p>웹툰은 한 회가 세로로 길게 이어집니다. 검색 결과에 대사와 그림이 함께 나오려면 말풍선이 어느 장면에 속하는지 알아야 합니다.</p>
+<h2>독자가 회차를 다시 찾는 방법<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
+<p>특정 장면이 나온 회차를 찾아본 적이 있는지 물었습니다. 이 문항의 응답 65건 중 72.3%가 찾아본 적이 있다고 답했습니다.</p>
+<p><img alt="웹툰 회차를 다시 찾은 빈도에 대한 응답 65건. 찾아본 적 없다는 응답은 27.7%입니다." src="../../_images/demand_graph.png" /></p>
+<p>장면 설명으로 찾는 기능과 대사로 찾는 기능을 따로 물었습니다. 두 문항 모두 긍정적인 응답이 많았습니다. 한 가지 단서만 기억해도 찾을 수 있도록 검색 방법을 나눴습니다.</p>
+<p><img alt="장면 검색과 대사 검색의 필요성에 관한 독자 설문 결과" src="../../_images/solution_graph.png" /></p>
+</section>
+<section id="id2">
+<h2>긴 웹툰 한 회를 검색 가능한 단위로 만들기<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<p>약 3만 장의 웹툰 이미지를 정리했습니다. 웹툰은 한 회가 세로로 길게 이어집니다. 검색 결과에 대사와 그림이 함께 나오려면 말풍선이 어느 장면에 속하는지 알아야 합니다.</p>
 <ol class="arabic simple">
 <li><p><strong>장면 분할</strong> — 픽셀값의 변화와 컷 사이의 여백을 이용해 긴 이미지를 나눴습니다.</p></li>
 <li><p><strong>대사 연결</strong> — OCR로 읽은 글자를 위치에 따라 묶고 해당 장면과 연결했습니다.</p></li>
@@ -155,9 +171,17 @@
 </ol>
 <p><img alt="웹툰 수집과 컷 분할, OCR, 이미지와 텍스트 검색을 웹 화면에 연결한 ODI 구조" src="../../_images/architecture.png" /></p>
 </section>
-<section id="id2">
-<h2>시연할 기능을 정한 기준<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
-<p>초기에는 캐릭터와 대화하는 기능과 화풍 변환도 시험했습니다. 챗봇은 기간 안에 캐릭터다운 대화 품질을 확보하기 어려웠고, 화풍 변환은 이미 비슷한 서비스가 많았습니다. 세 명이 장면 검색에 집중하기로 결정했습니다. 저는 데이터 수집부터 결과 화면까지 전체 구조를 설계하고 개발을 이끌었습니다. 세 가지 방식으로 장면을 찾을 수 있는 웹 프로토타입까지 완성했습니다.</p>
+<section id="id3">
+<h2>시연할 기능을 정한 기준<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<p>초기에는 캐릭터와 대화하는 기능과 화풍 변환도 시험했습니다. 챗봇은 기간 안에 캐릭터다운 대화 품질을 확보하기 어려웠고, 화풍 변환은 그림체와 세로 길이가 다양한 원고에 적용하기 까다로웠고 이미 비슷한 서비스도 많았습니다. 세 명이 장면 검색에 집중하기로 결정했습니다. 저는 데이터 수집부터 결과 화면까지 전체 구조를 설계하고 개발을 이끌었습니다. 세 가지 방식으로 장면을 찾을 수 있는 웹 프로토타입까지 완성했습니다.</p>
+<figure class="align-default" id="id4">
+<a class="reference internal image-reference" href="../../_images/mvp.png"><img alt="ODI에서 등장인물을 선택해 해당 인물이 나오는 회차를 찾는 화면" src="../../_images/mvp.png" style="width: 280px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">등장인물을 고르면 그 인물이 나오는 회차와 줄거리를 보여 주는 초기 검색 화면입니다.</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>이미지와 문장을 연결해 검색하는 과정에서 부딪친 문제는 대학원에서 비전 연구를 이어간 계기 중 하나였습니다. 이후에는 <a class="reference internal" href="../publications.html#reports"><span class="std std-ref">웹툰 산업의 기술 과제 기획</span></a>에 참여해 창작자가 필요한 자료를 어떻게 찾는지도 조사했습니다.</p>
 </section>
 </section>
 
