@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="ko" data-content_root="../../">
+<head>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>비문 검색에서 후보를 좁히는 방법 &mdash; 포트폴리오 0.1.0 문서</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+
+
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=b9c28cd0"></script>
+      <script src="../../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/translations.js?v=afa94a99"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="색인" href="../../genindex.html" />
+    <link rel="search" title="검색" href="../../search.html" />
+    <link rel="next" title="IIPL@CAU" href="cau-iipl.html" />
+    <link rel="prev" title="등록 사진이 적을 때의 비문 식별 실험" href="petnow-robustness.html" />
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../index.html" class="icon icon-home">
+            포트폴리오
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="petnow.html">Petnow Inc.</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="petnow-churn.html">비문 촬영 품질과 재촬영 안내 개선</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id2">한 장의 사진에서 읽을 수 있는 신호</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id3">데이터 준비부터 앱 적용까지</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="petnow-robustness.html">등록 사진이 적을 때의 비문 식별 실험</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id2">처음 보는 개로 평가하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id3">좌우 반전 이미지의 라벨과 손실 함수 비교</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id4">최고점과 마지막 구간의 평균</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">비문 검색에서 후보를 좁히는 방법</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">전체를 빠르게 훑고 후보를 다시 비교하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">더 빠른 방식을 도입하지 않은 이유</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id4">팀에서 계속 사용한 도구</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="cau-iipl.html">IIPL&#64;CAU</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="reflens.html">RefLens · 논문 인용과 원문 대조</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id1">논문 한 편을 올리면 검토할 곳이 보이도록</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">사용자가 평가한 부분</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hallucination.html">Fidelity · 분야별 언어 모델 평가</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hallucination.html#id1">질문과 근거를 분리해 평가하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hallucination.html#id2">어떤 모델을 선택할 것인가</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="dualcolor.html">DualColor · 스케치 채색의 색 번짐 줄이기</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="dualcolor.html#id1">한 배치에서 세 번 학습하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dualcolor.html#id2">경계의 오류를 측정하는 지표</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dualcolor.html#id3">실험 결과</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="cau-iipl.html#id1">공동 연구</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html">논문 및 연구 실적</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id2">주요 논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id3">01 · 논문 인용 검증</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id4">02 · 언어 모델의 분야별 평가</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id5">03 · 설명 가능한 이상 탐지</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id6">04 · 웹툰 창작 과정</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id7">05 · 스케치 자동 채색</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id8">국내 학술대회 발표</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id9">학위논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id10">석사</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id11">학사</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id12">소프트웨어 저작권 등록</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id13">기술 기획 연구</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="smilegate.html">Smilegate AI Membership</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="smg-webtoon.html">ODI · 대사와 그림으로 웹툰 장면 찾기</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">시연할 기능을 정한 기준</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">포트폴리오</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="petnow.html">Petnow Inc.</a></li>
+      <li class="breadcrumb-item active">비문 검색에서 후보를 좁히는 방법</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="id1">
+<h1>비문 검색에서 후보를 좁히는 방법<a class="headerlink" href="#id1" title="Link to this heading"></a></h1>
+<p><strong>펫나우  ·  2022.08–2023.04  ·  검색 실험 및 인식 모델 연구팀 리드</strong></p>
+<p>비문 사진 한 장이 들어올 때마다 등록된 모든 사진과 비교하면, 등록 사진이 늘어나는 만큼 연산량도 늘어납니다. 비교할 대상을 먼저 줄인 다음 여러 장의 사진을 함께 고려하는 검색을 실험했습니다.</p>
+<section id="id2">
+<h2>전체를 빠르게 훑고 후보를 다시 비교하기<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p><strong>후보 선별</strong> — 등록 이미지의 특징 벡터를 군집화했습니다. 질의 사진과 각 군집의 대표 벡터를 먼저 비교해 가까운 후보를 남겼습니다.</p></li>
+<li><p><strong>순위 결정</strong> — 남은 후보마다 등록 사진의 특징이 어떻게 분포하는지 살폈습니다. 분산을 반영하는 마할라노비스 거리, 분포 간 차이를 보는 바서슈타인 거리, 점 집합 간 차이를 보는 하우스도르프 거리를 비교했습니다.</p></li>
+</ol>
+<p>첫 단계에서 정답을 놓치면 두 번째 단계에서 되찾을 수 없습니다. 후보를 얼마나 적게 남길 수 있는지와 함께, 그 안에 정답이 남아 있는지도 중요한 기준이었습니다.</p>
+</section>
+<section id="id3">
+<h2>더 빠른 방식을 도입하지 않은 이유<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<p>실험에서는 비교량이 줄어 검색 속도가 개선됐습니다. 당시에는 사람이 상위 후보를 직접 확인할 수 있었고, 기존 검색도 서비스 규모를 감당했습니다. 군집을 관리하는 비용까지 고려해 CTO는 기존 검색을 유지하기로 했습니다.</p>
+</section>
+<section id="id4">
+<h2>팀에서 계속 사용한 도구<a class="headerlink" href="#id4" title="Link to this heading"></a></h2>
+<p>인식 모델 연구를 이끌며 백본, 손실 함수, 데이터 정제, 학습 설정 탐색을 팀원들과 나눠 진행했습니다. Ray Tune으로 학습 설정 탐색을 자동화하고 Weights &amp; Biases에 실험 조건과 결과를 남겼습니다. 인턴 주간 보고는 연구팀 전체가 결과를 함께 검토하는 기술 세미나로 확대했습니다.</p>
+<p>자동 재학습은 Google Cloud에서 TFX로 가능성을 검증했습니다. 기존 AWS 환경을 옮기는 비용이 커서 운영 환경 도입은 보류했습니다.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="petnow-robustness.html" class="btn btn-neutral float-left" title="등록 사진이 적을 때의 비문 식별 실험" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="cau-iipl.html" class="btn btn-neutral float-right" title="IIPL@CAU" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, 이승후.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

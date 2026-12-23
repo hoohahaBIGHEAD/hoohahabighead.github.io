@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="ko" data-content_root="../../">
+<head>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DualColor · 스케치 채색의 색 번짐 줄이기 &mdash; 포트폴리오 0.1.0 문서</title>
+      <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=e59714d7" />
+
+
+      <script src="../../_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=b9c28cd0"></script>
+      <script src="../../_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../_static/translations.js?v=afa94a99"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="색인" href="../../genindex.html" />
+    <link rel="search" title="검색" href="../../search.html" />
+    <link rel="next" title="논문 및 연구 실적" href="../publications.html" />
+    <link rel="prev" title="Fidelity · 분야별 언어 모델 평가" href="hallucination.html" />
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../index.html" class="icon icon-home">
+            포트폴리오
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="petnow.html">Petnow Inc.</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="petnow-churn.html">비문 촬영 품질과 재촬영 안내 개선</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id2">한 장의 사진에서 읽을 수 있는 신호</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-churn.html#id3">데이터 준비부터 앱 적용까지</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="petnow-robustness.html">등록 사진이 적을 때의 비문 식별 실험</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id2">처음 보는 개로 평가하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id3">좌우 반전 이미지의 라벨과 손실 함수 비교</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-robustness.html#id4">최고점과 마지막 구간의 평균</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="petnow-search.html">비문 검색에서 후보를 좁히는 방법</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id2">전체를 빠르게 훑고 후보를 다시 비교하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id3">더 빠른 방식을 도입하지 않은 이유</a></li>
+<li class="toctree-l3"><a class="reference internal" href="petnow-search.html#id4">팀에서 계속 사용한 도구</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="cau-iipl.html">IIPL&#64;CAU</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="reflens.html">RefLens · 논문 인용과 원문 대조</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id1">논문 한 편을 올리면 검토할 곳이 보이도록</a></li>
+<li class="toctree-l3"><a class="reference internal" href="reflens.html#id2">사용자가 평가한 부분</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hallucination.html">Fidelity · 분야별 언어 모델 평가</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hallucination.html#id1">질문과 근거를 분리해 평가하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hallucination.html#id2">어떤 모델을 선택할 것인가</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">DualColor · 스케치 채색의 색 번짐 줄이기</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id1">한 배치에서 세 번 학습하기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">경계의 오류를 측정하는 지표</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">실험 결과</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="cau-iipl.html#id1">공동 연구</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../publications.html">논문 및 연구 실적</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id2">주요 논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id3">01 · 논문 인용 검증</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id4">02 · 언어 모델의 분야별 평가</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id5">03 · 설명 가능한 이상 탐지</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id6">04 · 웹툰 창작 과정</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id7">05 · 스케치 자동 채색</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id8">국내 학술대회 발표</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id9">학위논문</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id10">석사</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../publications.html#id11">학사</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id12">소프트웨어 저작권 등록</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../publications.html#id13">기술 기획 연구</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="smilegate.html">Smilegate AI Membership</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="smg-webtoon.html">ODI · 대사와 그림으로 웹툰 장면 찾기</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id1">긴 웹툰 한 회를 검색 가능한 단위로 만들기</a></li>
+<li class="toctree-l3"><a class="reference internal" href="smg-webtoon.html#id2">시연할 기능을 정한 기준</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">포트폴리오</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="cau-iipl.html">IIPL&#64;CAU</a></li>
+      <li class="breadcrumb-item active">DualColor · 스케치 채색의 색 번짐 줄이기</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="dualcolor">
+<h1>DualColor · 스케치 채색의 색 번짐 줄이기<a class="headerlink" href="#dualcolor" title="Link to this heading"></a></h1>
+<p><strong>2024  ·  모델 설계, 학습 코드 및 평가 지표 구현  ·  ICTC 제1저자</strong></p>
+<p>스케치에는 앞머리와 얼굴 사이의 선은 남아 있어도, 두 영역을 구분하는 명암과 질감이 대부분 사라집니다. 모델이 피부색을 머리카락까지 칠하는 문제를 줄이기 위해, 명암이 남은 회색조 이미지에서 채색하는 법을 먼저 학습시켰습니다.</p>
+<figure class="align-default" id="id4">
+<a class="reference internal image-reference" href="../../_images/dual-two-cases.png"><img alt="두 사례의 원본, SGA와 DGC의 채색 결과, 각 모델의 오류 지도" src="../../_images/dual-two-cases.png" style="width: 360px;" />
+</a>
+<figcaption>
+<p><span class="caption-text">위에서부터 정답 원본, 기존 SGA의 채색 결과, 제안한 DGC의 채색 결과, SGA와 DGC의 오류 지도입니다. 왼쪽 사례에서는 앞머리 주변의 차이가 크고 오른쪽 사례에서는 개선 폭이 작습니다.</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<section id="id1">
+<h2>한 배치에서 세 번 학습하기<a class="headerlink" href="#id1" title="Link to this heading"></a></h2>
+<p>회색조 이미지의 정보를 스케치 채색 모델에 전달하는 DGC 학습 방식을 설계했습니다.</p>
+<ol class="arabic simple">
+<li><p>회색조 채색 모델이 원본 컬러 이미지를 복원하도록 학습합니다.</p></li>
+<li><p>스케치 채색 모델이 앞 단계의 채색 결과를 따라가도록 가중치를 갱신합니다.</p></li>
+<li><p>같은 스케치 채색 모델을 원본 컬러 이미지에 맞춰 한 번 더 갱신합니다.</p></li>
+</ol>
+</section>
+<section id="id2">
+<h2>경계의 오류를 측정하는 지표<a class="headerlink" href="#id2" title="Link to this heading"></a></h2>
+<p>이미지 전체가 비슷해도 작은 영역에서 색이 번질 수 있습니다. 이 문제를 따로 측정하려고 <strong>CBI</strong>를 설계했습니다. 원본과 결과물의 휘도 차이, 소벨 필터로 구한 기울기 차이를 각각 절댓값으로 계산했습니다. 두 값을 곱하고 15배 한 오류 지도의 제곱평균이 CBI입니다. 값이 작을수록 경계 주변의 오차가 작습니다. 밝기가 비슷한 색끼리 뒤섞인 경우에는 오류를 놓칠 수 있습니다.</p>
+</section>
+<section id="id3">
+<h2>실험 결과<a class="headerlink" href="#id3" title="Link to this heading"></a></h2>
+<p>256 × 256 해상도에서 학습용 31,696쌍과 평가용 579쌍을 사용했습니다.</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>학습 구성</p></th>
+<th class="head text-right"><p>FID ↓</p></th>
+<th class="head text-right"><p>SSIM ↑</p></th>
+<th class="head text-right"><p>CBI ↓</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>기존 SGA</p></td>
+<td class="text-right"><p>60.65</p></td>
+<td class="text-right"><p>0.8553</p></td>
+<td class="text-right"><p>0.0252</p></td>
+</tr>
+<tr class="row-odd"><td><p>SGA + DGC</p></td>
+<td class="text-right"><p>54.70</p></td>
+<td class="text-right"><p>0.8632</p></td>
+<td class="text-right"><p>0.0233</p></td>
+</tr>
+<tr class="row-even"><td><p>DGC에서 세 단계 학습 제외</p></td>
+<td class="text-right"><p>60.12</p></td>
+<td class="text-right"><p>0.8446</p></td>
+<td class="text-right"><p>0.0270</p></td>
+</tr>
+</tbody>
+</table>
+<p>세 단계 학습을 적용한 구성에서 색 번짐 지표가 가장 낮았습니다. 기존 SGA는 40에포크, 제안 방식은 20에포크 학습했으므로 두 결과의 차이에는 학습 조건의 영향도 포함됩니다.</p>
+<p><a class="reference external" href="https://doi.org/10.1109/ICTC62082.2024.10827481">ICTC 논문</a> · <a class="reference external" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11891342">대한전자공학회 국내 발표</a></p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="hallucination.html" class="btn btn-neutral float-left" title="Fidelity · 분야별 언어 모델 평가" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../publications.html" class="btn btn-neutral float-right" title="논문 및 연구 실적" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, 이승후.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>
